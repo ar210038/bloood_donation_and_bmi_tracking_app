@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "250900562905",
+    "firebase_url": "https://ass-job-1-default-rtdb.firebaseio.com",
+    "project_id": "ass-job-1",
+    "storage_bucket": "ass-job-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250900562905:android:88c7c808a7cf414d888fc8",
+        "android_client_info": {
+          "package_name": "com.example.assjob1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "250900562905-9jmr2mq0q29ait2d5agd4orn736ndtjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8XAfFkIMSAnBNWjJsOdSpiv0THCW-dKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "250900562905-9jmr2mq0q29ait2d5agd4orn736ndtjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250900562905:android:5198c2ea95a3263a888fc8",
+        "android_client_info": {
+          "package_name": "com.example.bloood"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "250900562905-9jmr2mq0q29ait2d5agd4orn736ndtjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8XAfFkIMSAnBNWjJsOdSpiv0THCW-dKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "250900562905-9jmr2mq0q29ait2d5agd4orn736ndtjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250900562905:android:186134bf564c018d888fc8",
+        "android_client_info": {
+          "package_name": "com.example.bloood.debug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "250900562905-9jmr2mq0q29ait2d5agd4orn736ndtjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8XAfFkIMSAnBNWjJsOdSpiv0THCW-dKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "250900562905-9jmr2mq0q29ait2d5agd4orn736ndtjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

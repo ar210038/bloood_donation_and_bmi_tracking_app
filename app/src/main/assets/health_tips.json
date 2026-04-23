@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "category": "Before Donation",
+    "title": "Stay well hydrated",
+    "description": "Drink at least 16 oz (500 ml) of water or juice before donating. Being well-hydrated makes it easier for blood to flow and helps prevent dizziness after donation.",
+    "iconRes": "ic_tip_water"
+  },
+  {
+    "id": 2,
+    "category": "Before Donation",
+    "title": "Eat a healthy meal",
+    "description": "Have a nutritious, iron-rich meal 2–3 hours before donating. Avoid fatty foods as they can affect blood tests. Good options include rice, lentils, leafy vegetables, and lean meat.",
+    "iconRes": "ic_tip_food"
+  },
+  {
+    "id": 3,
+    "category": "Before Donation",
+    "title": "Get a good night's sleep",
+    "description": "Make sure you get at least 7–8 hours of sleep the night before donation. Fatigue can lower your blood pressure and increase the risk of feeling faint after donating.",
+    "iconRes": "ic_tip_sleep"
+  },
+  {
+    "id": 4,
+    "category": "Before Donation",
+    "title": "Avoid alcohol for 24 hours",
+    "description": "Do not consume any alcohol for at least 24 hours before donating blood. Alcohol dehydrates the body and can cause complications during and after the donation process.",
+    "iconRes": "ic_tip_no_alcohol"
+  },
+  {
+    "id": 5,
+    "category": "Before Donation",
+    "title": "Wear comfortable clothing",
+    "description": "Wear a shirt with sleeves that can be rolled up easily above the elbow. Comfortable, loose-fitting clothing will make the process more relaxed.",
+    "iconRes": "ic_tip_clothing"
+  },
+  {
+    "id": 6,
+    "category": "After Donation",
+    "title": "Rest for 10–15 minutes",
+    "description": "Sit or lie down at the donation centre for at least 10–15 minutes after donating. Do not rush to stand up — this helps your body stabilise blood pressure.",
+    "iconRes": "ic_tip_rest"
+  },
+  {
+    "id": 7,
+    "category": "After Donation",
+    "title": "Drink extra fluids",
+    "description": "Drink an extra 4 glasses of water or juice over the next 24 hours. Avoid alcohol for at least 24 hours after donating to help your body replenish blood volume faster.",
+    "iconRes": "ic_tip_water"
+  },
+  {
+    "id": 8,
+    "category": "After Donation",
+    "title": "Avoid heavy lifting",
+    "description": "Do not lift heavy objects or do strenuous exercise for at least 24 hours after donating. If the needle site starts to bleed, apply firm pressure and raise your arm.",
+    "iconRes": "ic_tip_no_lifting"
+  },
+  {
+    "id": 9,
+    "category": "After Donation",
+    "title": "Eat iron-rich foods",
+    "description": "In the days after donating, eat iron-rich foods like spinach, red meat, beans, and fortified cereals to help your body rebuild red blood cells faster.",
+    "iconRes": "ic_tip_food"
+  },
+  {
+    "id": 10,
+    "category": "After Donation",
+    "title": "Avoid smoking for 3 hours",
+    "description": "If you smoke, avoid smoking for at least 3 hours after donating. Smoking reduces oxygen in the blood and can increase dizziness or lightheadedness.",
+    "iconRes": "ic_tip_no_smoking"
+  },
+  {
+    "id": 11,
+    "category": "Eligibility",
+    "title": "Age requirement",
+    "description": "Donors must be between 18 and 65 years old. First-time donors above 60 may need a doctor's clearance depending on local guidelines.",
+    "iconRes": "ic_tip_age"
+  },
+  {
+    "id": 12,
+    "category": "Eligibility",
+    "title": "Weight requirement",
+    "description": "You must weigh at least 50 kg (110 lbs) to donate whole blood. This ensures the donation volume is safe relative to your total blood volume.",
+    "iconRes": "ic_tip_weight"
+  },
+  {
+    "id": 13,
+    "category": "Eligibility",
+    "title": "Donation interval — 90 days",
+    "description": "Whole blood donors must wait at least 90 days (3 months) between donations. This allows your body to fully replenish red blood cells and iron levels.",
+    "iconRes": "ic_tip_calendar"
+  },
+  {
+    "id": 14,
+    "category": "Eligibility",
+    "title": "Haemoglobin check",
+    "description": "Your haemoglobin level must be at least 12.5 g/dL for women and 13.0 g/dL for men. A finger-prick test at the donation centre checks this before you donate.",
+    "iconRes": "ic_tip_blood_test"
+  },
+  {
+    "id": 15,
+    "category": "Eligibility",
+    "title": "Conditions that disqualify temporarily",
+    "description": "You cannot donate if you have had a cold, flu, or fever in the past 2 weeks; received a tattoo or piercing in the past 6 months; taken antibiotics in the past 7 days; or are pregnant or breastfeeding.",
+    "iconRes": "ic_tip_medical"
+  },
+  {
+    "id": 16,
+    "category": "General",
+    "title": "One donation can save 3 lives",
+    "description": "A single donation of approximately 450 ml of whole blood is separated into red cells, plasma, and platelets — each component can save a different person's life.",
+    "iconRes": "ic_tip_heart"
+  },
+  {
+    "id": 17,
+    "category": "General",
+    "title": "Blood is always needed",
+    "description": "Every 2 seconds, someone in the world needs blood. Hospitals need a constant fresh supply because blood and platelets have a limited shelf life of 35–42 days.",
+    "iconRes": "ic_tip_hospital"
+  },
+  {
+    "id": 18,
+    "category": "General",
+    "title": "O negative is the universal donor",
+    "description": "O negative blood can be transfused to patients of any blood type, making it especially critical in emergencies when there is no time to determine a patient's blood group.",
+    "iconRes": "ic_tip_universal"
+  },
+  {
+    "id": 19,
+    "category": "General",
+    "title": "Donating does not weaken you",
+    "description": "Your body replaces the donated plasma within 24 hours and replenishes red blood cells within 4–6 weeks. Most donors feel completely normal within a few hours.",
+    "iconRes": "ic_tip_strength"
+  },
+  {
+    "id": 20,
+    "category": "General",
+    "title": "Your blood is tested",
+    "description": "Every unit of donated blood is tested for HIV, Hepatitis B, Hepatitis C, syphilis, and other infections before use. Donation itself uses sterile, single-use equipment — you cannot get an infection from donating.",
+    "iconRes": "ic_tip_tested"
+  }
+]

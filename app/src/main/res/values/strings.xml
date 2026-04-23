@@ -1,0 +1,108 @@
+<resources>
+    <string name="app_name">RaktaSetu</string>
+    <string name="app_tagline">Connecting lives through blood</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_feed">Blood Requests</string>
+    <string name="nav_search">Find Donors</string>
+    <string name="nav_health">Health</string>
+
+    <!-- Auth -->
+    <string name="label_login">Log in</string>
+    <string name="label_register">Create account</string>
+    <string name="label_skip_login">Continue as guest</string>
+    <string name="label_email">Email address</string>
+    <string name="label_phone">Phone number</string>
+    <string name="label_password">Password</string>
+    <string name="label_name">Full name</string>
+    <string name="label_blood_group">Blood group</string>
+    <string name="label_age">Age</string>
+    <string name="label_height_cm">Height (cm)</string>
+    <string name="label_weight_kg">Weight (kg)</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_city">City / District</string>
+    <string name="label_address">Full address</string>
+    <string name="label_medical_notes">Medical notes (optional)</string>
+    <string name="label_medical_notes_hint">List any conditions, medications, or habits</string>
+
+    <!-- BMI -->
+    <string name="bmi_title">BMI Calculator</string>
+    <string name="bmi_subtitle">Check if you\'re eligible to donate blood</string>
+    <string name="bmi_calculate">Calculate BMI</string>
+    <string name="bmi_reset">Reset</string>
+    <string name="bmi_your_result">Your result</string>
+    <string name="bmi_ideal_range">Ideal weight for your height: %1$.1f–%2$.1f kg</string>
+    <string name="bmi_donation_eligible">✓ BMI is within donation-eligible range</string>
+    <string name="bmi_donation_not_eligible">✗ BMI is outside donation-eligible range</string>
+    <string name="bmi_error_height">Please enter a valid height (50–280 cm)</string>
+    <string name="bmi_error_weight">Please enter a valid weight (10–500 kg)</string>
+    <string name="bmi_categories_title">BMI categories</string>
+    <string name="bmi_scale_underweight">Underweight — below 18.5</string>
+    <string name="bmi_scale_normal">Normal — 18.5 to 24.9</string>
+    <string name="bmi_scale_overweight">Overweight — 25 to 29.9</string>
+    <string name="bmi_scale_obese">Obese — 30 and above</string>
+
+    <!-- Health Hub -->
+    <string name="health_hub_title">Health Suite</string>
+    <string name="health_hub_subtitle">Tools and tips to help you stay donation-ready</string>
+    <string name="health_hub_bmi_desc">Check your body mass index and donation readiness</string>
+    <string name="health_hub_tips_desc">20 tips on donation preparation, eligibility and recovery</string>
+    <string name="health_hub_offline_hint">Both tools work fully offline — no internet required.</string>
+
+    <!-- Health tips -->
+    <string name="tips_title">Health Tips</string>
+    <string name="tips_subtitle">Blood donation guidelines</string>
+    <string name="tips_empty">No tips available. Please check your connection.</string>
+    <string name="tips_cat_all">All</string>
+    <string name="tips_cat_before">Before Donation</string>
+    <string name="tips_cat_after">After Donation</string>
+    <string name="tips_cat_eligibility">Eligibility</string>
+    <string name="tips_cat_general">General</string>
+
+    <!-- Blood request -->
+    <string name="request_feed_title">Blood Requests</string>
+    <string name="request_post">Post a request</string>
+    <string name="request_call_now">Call now</string>
+    <string name="request_bags_required">%1$d bag(s) needed</string>
+    <string name="request_critical">CRITICAL</string>
+    <string name="request_urgency_low">Low urgency</string>
+    <string name="request_urgency_medium">Medium urgency</string>
+    <string name="request_urgency_high">Urgent</string>
+    <string name="request_urgency_critical">Critical</string>
+
+    <!-- Donor Search -->
+    <string name="search_donors_title">Find Donors</string>
+    <string name="search_donors_hint">Search by city or area</string>
+    <string name="search_donors_empty">No donors found</string>
+    <string name="search_banks_title">Blood Banks</string>
+    <string name="search_banks_subtitle">Find blood banks and collection centers near you</string>
+
+    <!-- Donor Dashboard -->
+    <string name="dashboard_donor_status">Donor status</string>
+    <string name="dashboard_physical_stats">Physical stats</string>
+    <string name="dashboard_eligible">Eligible to donate</string>
+    <string name="dashboard_update_stats">Update stats</string>
+    <string name="dashboard_log_date">Log date</string>
+
+    <!-- Donor -->
+    <string name="donor_toggle_on">Registered as active donor</string>
+    <string name="donor_toggle_off">Not registered as donor</string>
+    <string name="donor_eligibility_warning">You donated less than 90 days ago. You can register as a donor again in %1$d day(s).</string>
+    <string name="donor_last_donation">Last donation: %1$s</string>
+    <string name="donor_no_donation">No donation recorded</string>
+
+    <!-- Guest mode -->
+    <string name="guest_mode_banner">You\'re browsing as a guest. Log in to post requests or register as a donor.</string>
+    <string name="guest_login_prompt">Log in</string>
+
+    <!-- Common -->
+    <string name="btn_continue">Continue</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_no_internet">No internet connection.</string>
+</resources>

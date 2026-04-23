@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FINAL nav_bottom_tabs.xml — replaces all previous versions.
+  Includes all Phase 1–4 destinations and actions.
+-->
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_bottom_tabs"
+    app:startDestination="@id/nav_feed">
+
+    <!-- ── Feed tab ──────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/nav_feed"
+        android:name="com.example.bloood.fragment.FeedFragment"
+        android:label="@string/nav_feed"
+        tools:layout="@layout/fragment_feed">
+        <action android:id="@+id/action_feed_to_requestDetail"
+            app:destination="@id/requestDetailFragment"/>
+        <action android:id="@+id/action_feed_to_postRequest"
+            app:destination="@id/postRequestFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/requestDetailFragment"
+        android:name="com.example.bloood.fragment.RequestDetailFragment"
+        android:label="Request detail"
+        tools:layout="@layout/fragment_request_detail">
+        <argument android:name="requestId" app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/postRequestFragment"
+        android:name="com.example.bloood.fragment.PostRequestFragment"
+        android:label="@string/request_post"
+        tools:layout="@layout/fragment_post_request"/>
+
+    <!-- ── Search tab ─────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/nav_search"
+        android:name="com.example.bloood.fragment.DonorSearchFragment"
+        android:label="@string/nav_search"
+        tools:layout="@layout/fragment_donor_search">
+        <action android:id="@+id/action_search_to_nearbyBanks"
+            app:destination="@id/nearbyBanksFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nearbyBanksFragment"
+        android:name="com.example.bloood.fragment.NearbyBanksFragment"
+        android:label="Nearby blood banks"
+        tools:layout="@layout/fragment_nearby_banks"/>
+
+    <!-- ── Health tab ─────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/nav_health"
+        android:name="com.example.bloood.fragment.HealthHubFragment"
+        android:label="@string/nav_health"
+        tools:layout="@layout/fragment_health_hub">
+        <action android:id="@+id/action_hub_to_bmi"
+            app:destination="@id/bmiCalculatorFragment"/>
+        <action android:id="@+id/action_hub_to_tips"
+            app:destination="@id/healthTipsFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/bmiCalculatorFragment"
+        android:name="com.example.bloood.fragment.BmiCalculatorFragment"
+        android:label="@string/bmi_title"
+        tools:layout="@layout/fragment_bmi_calculator"/>
+
+    <fragment
+        android:id="@+id/healthTipsFragment"
+        android:name="com.example.bloood.fragment.HealthTipsFragment"
+        android:label="@string/tips_title"
+        tools:layout="@layout/fragment_health_tips"/>
+
+    <!-- ── Dashboard tab ──────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.example.bloood.fragment.DashboardFragment"
+        android:label="@string/nav_dashboard"
+        tools:layout="@layout/fragment_dashboard"/>
+
+    <!-- Global: guest login prompt navigates out to login screen -->
+    <action
+        android:id="@+id/action_main_to_login"
+        app:destination="@id/loginFragment"
+        app:popUpTo="@id/nav_bottom_tabs"
+        app:popUpToInclusive="true"/>
+
+</navigation>
